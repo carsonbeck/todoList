@@ -1,7 +1,7 @@
 import React from 'react';
 import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
 
-const Task = () => {
+const Task = (props) => {
     return (
         <View style={styles.item}>
             <View style={styles.itemLeft}>
@@ -26,7 +26,7 @@ const styles = StyleSheet.create({
     itemLeft: {
         flexDirection: 'row',
         alignItems: 'center',
-        flexWrap: 'warp',
+        flexWrap: 'wrap',
     },
     square: {
         width: 24,
@@ -42,7 +42,7 @@ const styles = StyleSheet.create({
     circular: {
         width: 12,
         height: 12,
-        BorderColor: '#55BCF6',
+        borderColor: '#55BCF6',
         borderWidth: 2,
     },
 });
